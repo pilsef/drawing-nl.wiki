@@ -226,4 +226,4 @@ This configuration generates the following image:
 
 ### More Examples
 
-More examples can be found on the [examples](https://bitbucket.org/Pilsef/drawing-nl/wiki/Examples) page.
+More examples can be found on the [examples](https://github.com/pilsef/drawing-nl/wiki/Examples) page.

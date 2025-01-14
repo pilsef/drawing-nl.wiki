@@ -43,16 +43,6 @@ func exec():
 
 ![2024-10-29@18.5.5.png](https://bitbucket.org/repo/67EkMEx/images/1195843042-2024-10-29@18.5.5.png)
 
-
-Embed it in a window of a certain size:
-
-```
-func exec():
-	return embedded(Color.DIM_GRAY, Vector2(160, 120), textd("Hello World")).exec()
-```
-
-![2024-10-29@18.12.9.png](https://bitbucket.org/repo/67EkMEx/images/1295645782-2024-10-29@18.12.9.png)
-
 Or use a combination of functions to decorate our base element, the "Hello World" text.
 
 ```
